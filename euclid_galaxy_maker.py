@@ -31,20 +31,38 @@ scripts rely on this ordering when they average consecutive pairs. Each stamp
 is 160 x 160 px at 0.1"/px with a constant +bias_level added.
 
 Every setting is a preset value that can be overridden on the command line.
+``--flux`` and ``--g1`` each take several values and one folder is written per
+flux / shear combination.
+
+Folder names
+------------
+``{flux}`` and ``{shear}`` in --out-dir are filled in for each combination.
+The shear label follows the convention of the shear-test script:
+
+    g1 =  0      -> 0000
+    g1 =  0.005  -> 0005      g1 = -0.005 -> 0005n
+    g1 =  0.01   -> 001       g1 = -0.01  -> 001n
+    g1 =  0.02   -> 002       g1 = -0.02  -> 002n
+
+(the "n" marks a negative shear). Any other value falls back to the digits
+after the decimal point (0.03 -> 03, -0.03 -> 03n); the shear-test script's
+SHEAR_MAP does not know such labels until you add them there.
 
 Examples
 --------
     python euclid_galaxy_maker.py --preset 3x
     python euclid_galaxy_maker.py --preset detector
     python euclid_galaxy_maker.py --preset detector --flux 1300 5200 13000
-    python euclid_galaxy_maker.py --preset detector --flux 1300 --g1 0.005 \\
-        --out-dir gal_stamps_1300_0005
+    # one folder per shear: gal_stamps_1300_0000, _0005, _0005n, _001, ...
+    python euclid_galaxy_maker.py --preset detector --flux 1300 \\
+        --g1 0 0.005 -0.005 0.01 -0.01 0.02 -0.02
     python euclid_galaxy_maker.py --preset detector --n-gal 10 --seed 1
 
 Only numpy, galsim, astropy and tqdm are needed (SHE_MetaCal is not).
 """
 
 import argparse
+import math
 import os
 import sys
 
@@ -54,6 +72,10 @@ import sys
 OBS_PIXEL_SCALE = 0.1          # arcsec / pixel
 STAMP_SIZE = 160               # pixels (the notebooks' obs_boxsize)
 GSP = None                     # galsim GSParams for the PSF
+
+# Folder-name labels for |g1| (same convention as the shear-test script's
+# SHEAR_MAP); a trailing "n" is added for negative shears.
+SHEAR_LABELS = {0.0: "0000", 0.005: "0005", 0.01: "001", 0.02: "002"}
 
 # Defaults for every setting; presets below override some of them.
 BASE_SETTINGS = dict(
@@ -70,14 +92,14 @@ BASE_SETTINGS = dict(
     psf_scale=OBS_PIXEL_SCALE, # pixel scale of psf_file, arcsec / pixel
     draw_method="no_pixel",
     bias_level=100.0,
-    out_dir="gal_stamps_{flux}",
+    out_dir="gal_stamps_{flux}",   # {flux} and {shear} are filled in
 )
 
 PRESETS = {
     # Euclid_galaxy_maker_3xPSF.ipynb
     "3x": dict(
         source="gaussian", flux=13000.0, n_gal=2500, psf_file=None,
-        draw_method="auto", out_dir="gal_stamps_{flux}_0000",
+        draw_method="auto", out_dir="gal_stamps_{flux}_{shear}",
     ),
     # Euclid_galaxy_maker_DetectorPSF.ipynb
     "detector": dict(
@@ -108,7 +130,7 @@ def resolve_settings(args):
     """Preset values overridden by any command-line options that were given."""
     s = {**BASE_SETTINGS, **PRESETS[args.preset]}
     for key in ("source", "n_gal", "sigma", "sersic_n", "hlr", "ellipticity",
-                "g1", "g2", "psf_file", "psf_scale", "draw_method",
+                "g2", "psf_file", "psf_scale", "draw_method",
                 "bias_level", "out_dir"):
         val = getattr(args, key)
         if val is not None:
@@ -116,12 +138,30 @@ def resolve_settings(args):
     if isinstance(s["psf_file"], str) and s["psf_file"].lower() == "none":
         s["psf_file"] = None
     s["fluxes"] = list(args.flux) if args.flux else [s["flux"]]
+    s["shears"] = list(args.g1) if args.g1 else [s["g1"]]
+    # Explicit shears need their level in the folder name.
+    if args.out_dir is None and args.g1 and "{shear}" not in s["out_dir"]:
+        s["out_dir"] += "_{shear}"
     return s
 
 
 def flux_label(flux):
     """13000.0 -> '13000' (used in folder names)."""
     return str(int(flux)) if float(flux).is_integer() else str(flux)
+
+
+def shear_label(g1):
+    """Folder-name label for a shear: 0.005 -> '0005', -0.005 -> '0005n'."""
+    a = abs(g1)
+    for value, label in SHEAR_LABELS.items():
+        if math.isclose(a, value, abs_tol=1e-9):
+            break
+    else:
+        label = f"{a:.6f}".split(".")[1].rstrip("0")   # 0.03 -> '03'
+        print(f"Note: shear label '{label}' for g1 = {abs(g1):g} is not in the "
+              "shear-test script's SHEAR_MAP; add it there to use these "
+              "folders.")
+    return label + ("n" if g1 < 0 else "")
 
 
 # --------------------------------------------------------------------------
@@ -225,9 +265,10 @@ def build_parser():
     p.add_argument("--n-gal", type=int, default=None,
                    help="number of pairs (2 stamps each)")
     p.add_argument("--out-dir", default=None,
-                   help="output folder; may contain {flux}, e.g. "
-                        "gal_stamps_{flux}_0000 (required when giving "
-                        "several --flux values)")
+                   help="output folder; {flux} and {shear} are filled in "
+                        "(required to contain them when several --flux / "
+                        "--g1 values are given). Default: the preset's, with "
+                        "_{shear} appended if --g1 is given")
     p.add_argument("--seed", type=int, default=None,
                    help="seed for the stamp offsets (default: unseeded, as in "
                         "the notebooks)")
@@ -239,8 +280,9 @@ def build_parser():
     p.add_argument("--hlr", type=float, default=None,
                    help="sersic half-light radius in arcsec")
     p.add_argument("--ellipticity", type=float, default=None)
-    p.add_argument("--g1", type=float, default=None,
-                   help="gravitational shear g1 (sersic only)")
+    p.add_argument("--g1", nargs="+", type=float, default=None,
+                   help="gravitational shear g1 (sersic only); one folder per "
+                        "value, e.g. --g1 0 0.005 -0.005 0.01 -0.01")
     p.add_argument("--g2", type=float, default=None,
                    help="gravitational shear g2 (sersic only)")
 
@@ -260,17 +302,27 @@ def main():
 
     if len(s["fluxes"]) > 1 and "{flux}" not in s["out_dir"]:
         sys.exit("Several --flux values need an --out-dir containing {flux}, "
-                 "e.g. --out-dir gal_stamps_{flux}")
-    if s["source"] == "gaussian" and (s["g1"] or s["g2"]):
-        print("Warning: g1/g2 are ignored for point sources "
-              "(source=gaussian).")
+                 "e.g. --out-dir gal_stamps_{flux}_{shear}")
+    if len(s["shears"]) > 1 and "{shear}" not in s["out_dir"]:
+        sys.exit("Several --g1 values need an --out-dir containing {shear}, "
+                 "e.g. --out-dir gal_stamps_{flux}_{shear}")
+    if s["source"] == "gaussian" and (any(s["shears"]) or s["g2"]):
+        print("Warning: g1/g2 are not applied to point sources "
+              "(source=gaussian); the stamps are unsheared and only the "
+              "folder names carry the shear label.")
+
+    jobs = [(flux, g1, s["out_dir"].format(flux=flux_label(flux),
+                                           shear=shear_label(g1)))
+            for flux in s["fluxes"] for g1 in s["shears"]]
+    if len({out_dir for _, _, out_dir in jobs}) != len(jobs):
+        sys.exit("Some flux / shear combinations map to the same folder; "
+                 "check --out-dir and for repeated --flux / --g1 values.")
 
     load_dependencies()
     psf = make_psf(s["psf_file"], s["psf_scale"]) if s["psf_file"] else None
 
-    for flux in s["fluxes"]:
-        out_dir = s["out_dir"].format(flux=flux_label(flux))
-        make_stamps(s, flux, out_dir, psf, seed=args.seed)
+    for flux, g1, out_dir in jobs:
+        make_stamps({**s, "g1": g1}, flux, out_dir, psf, seed=args.seed)
 
 
 if __name__ == "__main__":
