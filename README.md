@@ -1,7 +1,7 @@
 # PixelBounce
 
 PixelBounce experiments for measuring the impact of detector pixel-bounce
-effects on weak-lensing flux and shear estimates.
+effects on weak-lensing shear estimates.
 
 The repository contains two command-line Python programs that combine the
 original MetaCal analysis notebooks:
