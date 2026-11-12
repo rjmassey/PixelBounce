@@ -16,6 +16,8 @@ Work primarily on `euclid_galaxy_maker.py`, `shear_test_metacal.py`, and
   unless the task explicitly requests a breaking change.
 - Preserve the generated stamp-pair ordering: consecutive FITS files form a
   rotated, noise-canceling pair consumed by the analysis scripts.
+- When changing generated folder labels or shear values, keep
+  `euclid_galaxy_maker.py` and the shear-test `SHEAR_MAP` synchronized.
 - Treat numerical defaults, PSF definitions, PixelBounce presets, and shear
   mappings as scientific configuration. Change them only with a clear reason
   and document the impact.

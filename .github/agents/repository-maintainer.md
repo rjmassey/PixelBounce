@@ -16,6 +16,8 @@ metadata. Keep documentation aligned with the three Python entry points:
 
 - Document commands that exist in the scripts; do not invent unsupported
   installation steps, datasets, or output guarantees.
+- Keep examples accurate when the generator supports multiple flux or shear
+  values and uses `{flux}` / `{shear}` output-directory placeholders.
 - Keep setup guidance clear about external dependencies, input data, and
   default paths that are specific to the original environment.
 - Preserve the selected project license and keep copyright notices consistent.

@@ -63,11 +63,19 @@ python euclid_galaxy_maker.py \
   --preset detector \
   --flux 1300 5200 13000 \
   --seed 1
+
+# Generate one folder per input shear
+python euclid_galaxy_maker.py \
+  --preset detector \
+  --flux 1300 \
+  --g1 0 0.005 -0.005 0.01 -0.01 0.02 -0.02
 ```
 
 Each generated pair contains two FITS stamps with rotated galaxy orientations
 and opposite noise realisations. The analysis scripts rely on consecutive
-files being paired, so do not reorder or rename generated files.
+files being paired, so do not reorder or rename generated files. When multiple
+flux or shear values are requested, `--out-dir` must contain the corresponding
+`{flux}` and/or `{shear}` placeholder.
 
 Typical commands:
 
@@ -111,11 +119,18 @@ non-interactive plotting backend by default.
 
 `euclid_galaxy_maker.py` produces folders such as
 `gal_stamps_13000_0000` for the `3x` preset and `gal_stamps_5200` for the
-`detector` preset. Input folders for the analysis scripts follow the naming
-conventions used by the source notebooks, including patterns such as
-`gal_stamps_<flux>_<shear>` and `gal_stamps_<flux>_psf`. PSF filenames and the
-expected folder pattern vary by `--psf-mode`; the selected mode is documented
-in each script's module docstring.
+`detector` preset. Supplying `--g1` creates shear-specific folders such as
+`gal_stamps_1300_0005`, `gal_stamps_1300_0005n`, and
+`gal_stamps_1300_001`. The `n` suffix marks negative shear. Standard labels
+`0000`, `0005`, `001`, and `002` match the shear-test script; custom shear
+values are reported by the generator and must be added to that script's
+`SHEAR_MAP` before analysis.
+
+Input folders for the analysis scripts follow the naming conventions used by
+the source notebooks, including patterns such as `gal_stamps_<flux>_<shear>`
+and `gal_stamps_<flux>_psf`. PSF filenames and the expected folder pattern vary
+by `--psf-mode`; the selected mode is documented in each script's module
+docstring.
 
 Generated files can be numerous and data-dependent. Keep large FITS,
 catalogue, and plot outputs out of version control unless they are deliberately
