@@ -7,12 +7,15 @@ description: Maintain the PixelBounce MetaCal analysis scripts without changing 
 
 ## Scope
 
-Work primarily on `shear_test_metacal.py` and `flux_test_metacal.py`.
+Work primarily on `euclid_galaxy_maker.py`, `shear_test_metacal.py`, and
+`flux_test_metacal.py`.
 
 ## Rules
 
 - Preserve the command-line interfaces and existing output naming conventions
   unless the task explicitly requests a breaking change.
+- Preserve the generated stamp-pair ordering: consecutive FITS files form a
+  rotated, noise-canceling pair consumed by the analysis scripts.
 - Treat numerical defaults, PSF definitions, PixelBounce presets, and shear
   mappings as scientific configuration. Change them only with a clear reason
   and document the impact.
@@ -30,6 +33,7 @@ Work primarily on `shear_test_metacal.py` and `flux_test_metacal.py`.
 Run both help commands after CLI or import changes:
 
 ```bash
+python euclid_galaxy_maker.py --help
 python shear_test_metacal.py --help
 python flux_test_metacal.py --help
 ```

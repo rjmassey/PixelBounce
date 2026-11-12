@@ -8,7 +8,9 @@ description: Keep PixelBounce documentation, repository metadata, and generated-
 ## Scope
 
 Maintain `README.md`, `LICENSE`, `.github/`, and other repository-level
-metadata. Keep documentation aligned with the two Python entry points.
+metadata. Keep documentation aligned with the three Python entry points:
+`euclid_galaxy_maker.py`, `shear_test_metacal.py`, and
+`flux_test_metacal.py`.
 
 ## Rules
 

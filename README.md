@@ -3,24 +3,27 @@
 PixelBounce experiments for measuring the impact of detector pixel-bounce
 effects on weak-lensing shear estimates.
 
-The repository contains two command-line Python programs that combine the
-original MetaCal analysis notebooks:
+The repository contains three command-line Python programs that combine the
+original analysis notebooks:
 
+- `euclid_galaxy_maker.py` generates paired Euclid-like FITS postage stamps.
 - `shear_test_metacal.py` runs shear-recovery tests and PixelBounce parameter
   sweeps.
 - `flux_test_metacal.py` runs flux-level tests and alpha/beta scans.
 
-Both programs expect the input stamp folders, PSF FITS files, and SExtractor
-configuration to be available in the working directory. They write generated
-catalogues, CSV files, and plots to the directory passed with `--outdir`
-(the current directory by default).
+The stamp maker requires only NumPy, GalSim, astropy, and tqdm. The shear and
+flux analysis scripts additionally expect input stamp folders, PSF FITS files,
+and SExtractor configuration to be available in the working directory. They
+write generated catalogues, CSV files, and plots to the directory passed with
+`--outdir` (the current directory by default).
 
 ## Requirements
 
 The scripts are designed for a research environment containing:
 
 - Python 3
-- NumPy, pandas, matplotlib, astropy, GalSim, and tqdm
+- NumPy, astropy, GalSim, and tqdm for stamp generation
+- pandas and matplotlib for the analysis scripts
 - [SHE_MetaCal](https://github.com/GalSim-developers/SHE_MetaCal) on
   `PYTHONPATH` or supplied with `--shemetacal-path`
 - arcticpy with `pixel_bounce_new` on `PYTHONPATH` or supplied with
@@ -41,9 +44,30 @@ export ARCTIC_PATH=/path/to/arctic/python
 See the complete command-line help with:
 
 ```bash
+python euclid_galaxy_maker.py --help
 python shear_test_metacal.py --help
 python flux_test_metacal.py --help
 ```
+
+Generate input stamps before running the analyses:
+
+```bash
+# Reproduce the 3x point-source notebook setup
+python euclid_galaxy_maker.py --preset 3x
+
+# Generate detector-PSF galaxy stamps
+python euclid_galaxy_maker.py --preset detector
+
+# Generate several flux levels with a fixed seed
+python euclid_galaxy_maker.py \
+  --preset detector \
+  --flux 1300 5200 13000 \
+  --seed 1
+```
+
+Each generated pair contains two FITS stamps with rotated galaxy orientations
+and opposite noise realisations. The analysis scripts rely on consecutive
+files being paired, so do not reorder or rename generated files.
 
 Typical commands:
 
@@ -85,11 +109,13 @@ non-interactive plotting backend by default.
 
 ## Input and output conventions
 
-Input folders follow the naming conventions used by the source notebooks,
-including patterns such as `gal_stamps_<flux>_<shear>` and
-`gal_stamps_<flux>_psf`. PSF filenames and the expected folder pattern vary by
-`--psf-mode`; the selected mode is documented in each script's module
-docstring.
+`euclid_galaxy_maker.py` produces folders such as
+`gal_stamps_13000_0000` for the `3x` preset and `gal_stamps_5200` for the
+`detector` preset. Input folders for the analysis scripts follow the naming
+conventions used by the source notebooks, including patterns such as
+`gal_stamps_<flux>_<shear>` and `gal_stamps_<flux>_psf`. PSF filenames and the
+expected folder pattern vary by `--psf-mode`; the selected mode is documented
+in each script's module docstring.
 
 Generated files can be numerous and data-dependent. Keep large FITS,
 catalogue, and plot outputs out of version control unless they are deliberately
@@ -102,6 +128,7 @@ The scripts intentionally lazy-load heavy scientific dependencies so that
 changes, at minimum verify:
 
 ```bash
+python euclid_galaxy_maker.py --help
 python shear_test_metacal.py --help
 python flux_test_metacal.py --help
 ```
