@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.fits
+*.fits.gz
+gal_stamps_*/
+cti_20240525_groupA/
+pixel_bounce_runs/
