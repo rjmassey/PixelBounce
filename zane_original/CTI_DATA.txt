@@ -1,0 +1,4215 @@
+{
+    "Time": "DATE-OBS=2025-02-17T00:10:03.606273Z -> correction_time=329.000000 days since 1st July 2023",
+    "5-3G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2845098299143978,
+            "well_fill_power": 0.42660539677916137,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003798917178334993,
+                    "release_timescale": 0.6430672883711707,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009244300129148184,
+                    "release_timescale": 12.364062976588217,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.9824232239539794,
+            "well_fill_power": 0.8223819008346869,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0010165450082678731,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.022354115197545283,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.019758143985169355,
+                    "release_timescale": 17.21759918930841,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04182554608133363,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-2F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.8600065970976445,
+            "well_fill_power": 0.4644372543346846,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003744734316854145,
+                    "release_timescale": 0.6356416330564739,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007356177062866547,
+                    "release_timescale": 11.423061047201271,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.879594680356357,
+            "well_fill_power": 0.568161409355272,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009249238791283104,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.018977854923189937,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00912562407641804,
+                    "release_timescale": 14.037139733491273,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03598991996010313,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-2F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.65959589619423,
+            "well_fill_power": 0.4923040148885552,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003674704638555561,
+                    "release_timescale": 0.6379626847921825,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007459821941845565,
+                    "release_timescale": 10.439988818360828,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.544752677307082,
+            "well_fill_power": 0.5585113469449641,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009062892264304136,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013549393583972568,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010334599437434065,
+                    "release_timescale": 16.239331236643867,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.026384429039233787,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-3H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.1531523749632866,
+            "well_fill_power": 0.3663895239848128,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0037372947494434244,
+                    "release_timescale": 0.6884975504364228,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0066343310792989245,
+                    "release_timescale": 11.836959115720749,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.652678405849361,
+            "well_fill_power": 0.6663565939072724,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0011913921840464576,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.026910416095426326,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.018397387368930214,
+                    "release_timescale": 15.758718756219434,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.051205531098149584,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-5E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6186046295457972,
+            "well_fill_power": 0.46804400866371465,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004732798658919086,
+                    "release_timescale": 0.6201998015684995,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009690807831441462,
+                    "release_timescale": 11.125671639296014,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.3841727483107946,
+            "well_fill_power": 0.6173693419234372,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0005015074607357909,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010468072025340351,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.019106844322818974,
+                    "release_timescale": 15.661271070553909,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.020583284194207557,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-2G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6507429778700937,
+            "well_fill_power": 0.48826298766455895,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0044841945784145874,
+                    "release_timescale": 0.7422958981535518,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016123601294329368,
+                    "release_timescale": 14.948984989267496,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.1651046890854964,
+            "well_fill_power": 0.7226543453433281,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00043805017031416413,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009109979046280203,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.029271751388145063,
+                    "release_timescale": 10.055139804522847,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.017331945596302755,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-2G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2490185911339846,
+            "well_fill_power": 0.1920665372089351,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 3.0472292075371893e-23,
+                    "release_timescale": 9.936422725313853e-26,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 3.274544674499922e-23,
+                    "release_timescale": 5.000000000000001,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4990669286546245,
+            "well_fill_power": 0.4698403041029211,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.001035897127673488,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015651989558641957,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01504928673882237,
+                    "release_timescale": 13.430860844304483,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030381467564751286,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-5F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.9559974539724962,
+            "well_fill_power": 0.29732368074716536,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003949403765527017,
+                    "release_timescale": 0.6992139836603408,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004381020334057333,
+                    "release_timescale": 11.204841991441494,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2815472047920267,
+            "well_fill_power": 0.45755825375594444,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0005009683359299617,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011170399141214813,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014401723191386377,
+                    "release_timescale": 15.332074192342551,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.021827145412850742,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-2H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3835701596572314,
+            "well_fill_power": 0.43190668146471456,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003933208855121967,
+                    "release_timescale": 0.626702931590061,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007857548887323491,
+                    "release_timescale": 11.37536874853057,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.455981126299719,
+            "well_fill_power": 0.7811049515368292,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0011125123797195043,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.029334478511032987,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.022381842532941662,
+                    "release_timescale": 16.367405181815975,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.055031528686150445,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-4E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.7070671910561095,
+            "well_fill_power": 0.45254093170858956,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00472405003404275,
+                    "release_timescale": 0.6349199812197447,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011512415514816188,
+                    "release_timescale": 13.900209165822274,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.706608382304296,
+            "well_fill_power": 0.4709085820811152,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0003352533990813403,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006608778326661981,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.018757391752409026,
+                    "release_timescale": 21.06531140808342,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013025697947119233,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-2H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8890455720567525,
+            "well_fill_power": 0.10455954019214976,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0018239631889423978,
+                    "release_timescale": 0.5895643770770225,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0031173267708634587,
+                    "release_timescale": 8.032749615905246,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.5598949896059646,
+            "well_fill_power": 0.653650830079753,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.000984366681056675,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015649502163252702,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.018925167354379453,
+                    "release_timescale": 16.279002614437026,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03003638032035915,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-5G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3276564510128053,
+            "well_fill_power": 0.41710361931243267,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0044058474002950055,
+                    "release_timescale": 0.6853850519073041,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008660131803097878,
+                    "release_timescale": 12.617921788737627,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.8776137288183037,
+            "well_fill_power": 0.7625423319295848,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009032765277098562,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.026109948043274593,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.025617125794862684,
+                    "release_timescale": 14.804457137965565,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04873777688597635,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-4F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.458836244415841,
+            "well_fill_power": 0.4476514300101686,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004096064334326442,
+                    "release_timescale": 0.5992911248092795,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006768420021465141,
+                    "release_timescale": 10.661936649836989,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.3052009837223637,
+            "well_fill_power": 0.39162571058317636,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0005389014092741513,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009356138996266148,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010811170222499247,
+                    "release_timescale": 19.77986029078874,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01865436679972931,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-3E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.5540398272341165,
+            "well_fill_power": 0.44619688067434216,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0037090383333182072,
+                    "release_timescale": 0.6491008199595548,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006839521363641134,
+                    "release_timescale": 11.756894719248102,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.1445053805995666,
+            "well_fill_power": 0.5029916290634682,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007639086455857273,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01289596895764427,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015553032060561562,
+                    "release_timescale": 15.67077331606039,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.025249668925461953,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-4G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2207781662349793,
+            "well_fill_power": 0.382338330925698,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004084190657972131,
+                    "release_timescale": 0.6214980221788171,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0068922699797885015,
+                    "release_timescale": 11.399397217338427,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.464432590006401,
+            "well_fill_power": 0.7374085233203006,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0010961535280268053,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0324134790269188,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.025716812340766,
+                    "release_timescale": 16.350576828477163,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06218551207157962,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-3F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4493794421466473,
+            "well_fill_power": 0.4457943264637496,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004030201149375443,
+                    "release_timescale": 0.667422587258099,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010420701732661398,
+                    "release_timescale": 13.023267692476495,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.7025953570625454,
+            "well_fill_power": 0.6075127205094547,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009838529599179183,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01684109906605813,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013754400089566124,
+                    "release_timescale": 17.36668199520961,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03301651393874006,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-3F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6182168358693994,
+            "well_fill_power": 0.4621205636123349,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004051529960056911,
+                    "release_timescale": 0.6388857378874102,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009502884311611415,
+                    "release_timescale": 10.49138288697214,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.1328137662223026,
+            "well_fill_power": 0.5644158934340985,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0013897397994825371,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.024220759817521097,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0049823573580440135,
+                    "release_timescale": 13.142454322062719,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04612092256041519,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-4H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.7386992915089718,
+            "well_fill_power": 0.2612725896153518,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003579823815788168,
+                    "release_timescale": 0.6236103763254176,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004922037877307302,
+                    "release_timescale": 10.898671848286195,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.702856030997227,
+            "well_fill_power": 0.7179941297638456,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0016848593162554016,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03615598044686378,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015872947859253653,
+                    "release_timescale": 17.17345917103174,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.07129842709869895,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-6E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.5976701179217835,
+            "well_fill_power": 0.18568211547974992,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0031050846293754686,
+                    "release_timescale": 0.6246067906905229,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0034620367092274393,
+                    "release_timescale": 11.693761855332035,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.056059357368168,
+            "well_fill_power": 0.5152965870849358,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0006887689812501313,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015274267096547977,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011484722169267299,
+                    "release_timescale": 18.090578087708202,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030056320973903223,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-5E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.851720834841801,
+            "well_fill_power": 0.4570677778278311,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004633858708518514,
+                    "release_timescale": 0.6462476872786944,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00630306211269121,
+                    "release_timescale": 10.300417434767482,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.486883343918746,
+            "well_fill_power": 0.5346405141947971,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00044146517237707246,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007004588618651014,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01295333426145566,
+                    "release_timescale": 16.728084421754463,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013817616296416807,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-3G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.010000000000000002,
+            "well_fill_power": 0.09349788784995944,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0007149112224220915,
+                    "release_timescale": 0.9999999999999999,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 7.244038707996784e-19,
+                    "release_timescale": 10.758257548487839,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.879919451474947,
+            "well_fill_power": 0.6124467613518304,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009053786835764301,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014046733760175944,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.023544594863256628,
+                    "release_timescale": 16.84076445076001,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02704480013617762,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-6F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.9153545911087776,
+            "well_fill_power": 0.2717614411126768,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0037450444999813457,
+                    "release_timescale": 0.6416346842280375,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005085358255734262,
+                    "release_timescale": 13.249249737973518,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.1343511903563614,
+            "well_fill_power": 0.5132986225097084,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.000771289401046737,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016945543312430308,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00819854939010713,
+                    "release_timescale": 18.006095277854133,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03381210508791025,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-5F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.12758711569283,
+            "well_fill_power": 0.4821938107576648,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0046012594247825936,
+                    "release_timescale": 0.6217627411463866,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007388854279640447,
+                    "release_timescale": 9.647541704255524,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.8027943039863672,
+            "well_fill_power": 0.4512704839150558,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00040735164025730255,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008228089979945749,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013242156723947053,
+                    "release_timescale": 16.6153569902393,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015942937705312864,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-3H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.060399445980701336,
+            "well_fill_power": 0.07795404995020458,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0008411288171461646,
+                    "release_timescale": 0.8273036005520694,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0009719209671086049,
+                    "release_timescale": 11.585834017576689,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3982318218325662,
+            "well_fill_power": 0.6726623764760413,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0010449773528393407,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01902616396223056,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016741510856808795,
+                    "release_timescale": 14.31135435752993,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03666818160251654,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-6G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4385293014705096,
+            "well_fill_power": 0.4459489577615441,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0054219449721934114,
+                    "release_timescale": 0.6058803288229465,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012156681282464936,
+                    "release_timescale": 15.066957429794435,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.482750719727292,
+            "well_fill_power": 0.6588123597385614,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0003347620650189428,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013224289874539401,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010971243610629431,
+                    "release_timescale": 11.616576630721582,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02337333691276352,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-5G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3427558304024911,
+            "well_fill_power": 0.41728761559518185,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004162416826506459,
+                    "release_timescale": 0.6482359333310724,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00848715407584369,
+                    "release_timescale": 11.507422703793518,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8287069111613181,
+            "well_fill_power": 0.8225750216106842,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009128843406655027,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01953748060335909,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013439982835827646,
+                    "release_timescale": 17.716690039178836,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.036825427688843754,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "3-6H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3268991998339563,
+            "well_fill_power": 0.3867409699495457,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005015126143598633,
+                    "release_timescale": 0.5552654334814133,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007145633911339457,
+                    "release_timescale": 11.798609491751922,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.590569885883855,
+            "well_fill_power": 0.7998612407975687,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009222227977375015,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030243731367986786,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014004014060941138,
+                    "release_timescale": 16.488494053459917,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.05721643001973975,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-4E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.4268487570030364,
+            "well_fill_power": 0.4616619701555888,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004701946524999005,
+                    "release_timescale": 0.6354859712934724,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008885101637525823,
+                    "release_timescale": 10.829219170616923,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.5944963823720073,
+            "well_fill_power": 0.44358348330575625,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00036989812250360856,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007763953057388343,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014627888719566818,
+                    "release_timescale": 18.294606312602387,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01592718314321497,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-5H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2838484222429503,
+            "well_fill_power": 0.42768381910053094,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004236407934756355,
+                    "release_timescale": 0.6070432474629311,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007435252724076501,
+                    "release_timescale": 10.6818099299303,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4337436695107673,
+            "well_fill_power": 0.8312296920666389,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.002106342968814766,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03502823671957745,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015054579453155335,
+                    "release_timescale": 17.36544511115286,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06741107350776886,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-1E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.0100626190383326,
+            "well_fill_power": 0.47807947190604183,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004770840983163743,
+                    "release_timescale": 0.6747361155577234,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011159386555998954,
+                    "release_timescale": 12.524210485479266,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.306071400011299,
+            "well_fill_power": 0.5054280091647483,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0004802280458032933,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009890009795064297,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010413180550124922,
+                    "release_timescale": 17.30918814845895,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01959313049557014,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-4F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.9794773064771016,
+            "well_fill_power": 0.3088350495952937,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0028583235637202687,
+                    "release_timescale": 0.664522039443901,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004271139837657812,
+                    "release_timescale": 10.184456317656888,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.5966795032381293,
+            "well_fill_power": 0.4581572280275067,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007886576531182427,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013405617580397615,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005738743849550877,
+                    "release_timescale": 20.318441464867288,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.029190542331867773,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-6E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.6994243103639692,
+            "well_fill_power": 0.49513212231474474,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004808274349839866,
+                    "release_timescale": 0.5315159166878777,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006404876727796179,
+                    "release_timescale": 6.895197693624532,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.863730380270927,
+            "well_fill_power": 0.5506280519817282,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.001054535061028473,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.021560953010940593,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008032921732829294,
+                    "release_timescale": 16.825790549549108,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.043511846952981874,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-1F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.3041562615281177,
+            "well_fill_power": 0.09559160443772717,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003210175973130217,
+                    "release_timescale": 0.8236922915773244,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005507231304560786,
+                    "release_timescale": 11.43571666216639,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.433942677546714,
+            "well_fill_power": 0.5633833975391977,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00051579980931703,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013416735629593052,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012259066209544993,
+                    "release_timescale": 17.266704458514923,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02641327833315141,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-4G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.6864353066981298,
+            "well_fill_power": 0.231827140271965,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0014755671269404058,
+                    "release_timescale": 0.5149367694904998,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0021217213139593416,
+                    "release_timescale": 5.115561363945749,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.5289042359231386,
+            "well_fill_power": 0.44107327146465486,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0005255927403192141,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012369953707650691,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009906247212743339,
+                    "release_timescale": 15.775717881160249,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.024158135275957577,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-6F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.7035545586256973,
+            "well_fill_power": 0.4698397837431138,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005108854413792788,
+                    "release_timescale": 0.6330184762273969,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009216666819314986,
+                    "release_timescale": 13.617779762278575,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.1312850718542173,
+            "well_fill_power": 0.47830592665359706,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007650884257455584,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013370384390245089,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01009870756242522,
+                    "release_timescale": 17.677903177199436,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.027576591700813897,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-1G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2930348826873412,
+            "well_fill_power": 0.45849187881812464,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004112626255930083,
+                    "release_timescale": 0.6543245142314361,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010046301719954168,
+                    "release_timescale": 13.351594405286772,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8561330544846943,
+            "well_fill_power": 0.8279082280478817,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0013337851025659615,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03454397356834771,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01225265174162692,
+                    "release_timescale": 17.502290873457753,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06933982629022341,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-4H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.378834276128503,
+            "well_fill_power": 0.475924198623698,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004033707377114205,
+                    "release_timescale": 0.5786188605303467,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008405906956715963,
+                    "release_timescale": 9.18261367840534,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.373217604997826,
+            "well_fill_power": 0.5575734860445275,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009455673414508623,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0208978451763618,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016877471514631353,
+                    "release_timescale": 19.61153633214006,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0421110552463088,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-6G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.0064533208522202,
+            "well_fill_power": 0.3284965818143582,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003941619263731206,
+                    "release_timescale": 0.6203047032113931,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00485897836539078,
+                    "release_timescale": 11.312595713600297,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.502990293223474,
+            "well_fill_power": 0.7382714944858907,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0011212949632426559,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.032962716093438066,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.022083950794497303,
+                    "release_timescale": 18.615603177859096,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06461928736068083,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-1H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.064240468613577,
+            "well_fill_power": 0.3873680882944035,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0035371116713761967,
+                    "release_timescale": 0.6456830263595392,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006163554412187619,
+                    "release_timescale": 10.153909999318303,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8676158981072662,
+            "well_fill_power": 0.7839572607144675,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0014379944660026644,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03327538055366219,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.021496423788820954,
+                    "release_timescale": 17.33932305311668,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06639742450774823,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-6H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3673943465283769,
+            "well_fill_power": 0.43878791498681935,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00469136283411786,
+                    "release_timescale": 0.5595752871292686,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006284932987367134,
+                    "release_timescale": 8.67032424914031,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.38682540409984,
+            "well_fill_power": 0.7405964276138663,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0014832466399202868,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030090406804020357,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.018148924085698823,
+                    "release_timescale": 17.14145072235833,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06069575707257535,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-5E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.1041536707453043,
+            "well_fill_power": 0.4690578809267855,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004170945343930728,
+                    "release_timescale": 0.6645412700815846,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009572084813053036,
+                    "release_timescale": 12.415247023788544,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.044985514146436,
+            "well_fill_power": 0.5166815640526139,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0008170112017587338,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014399115525160062,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01873919580955008,
+                    "release_timescale": 17.36542379456193,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.027956569656742866,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-2E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.014858847376542,
+            "well_fill_power": 0.4812428585000988,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004765726521072029,
+                    "release_timescale": 0.6166100199675038,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008839747820811084,
+                    "release_timescale": 11.62880435285023,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.3000672678283394,
+            "well_fill_power": 0.5321272698586496,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0003948883886390198,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010096719238035857,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.017896669443251054,
+                    "release_timescale": 16.781909850898707,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.019813106774158512,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-1E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.703564371363711,
+            "well_fill_power": 0.4373623712453854,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0042307667693459745,
+                    "release_timescale": 0.576347633603372,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007884859807516086,
+                    "release_timescale": 9.496362955416094,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.931714560734259,
+            "well_fill_power": 0.47255734495899576,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007058422780027469,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015671053134741507,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0049275129543818255,
+                    "release_timescale": 19.102756269021704,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03101887838746393,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-5F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.3474061609366883,
+            "well_fill_power": 0.4433540307138512,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0036450337086543884,
+                    "release_timescale": 0.6680003454254275,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00672097782428293,
+                    "release_timescale": 10.260834712988085,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.8604306843341474,
+            "well_fill_power": 0.5281151462770602,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00046960415255552755,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008024830475810513,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008205751831770467,
+                    "release_timescale": 17.17290953434493,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015729984879620983,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-2F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.5821553914498429,
+            "well_fill_power": 0.1760735830537109,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0026312082317807234,
+                    "release_timescale": 0.7677027153523963,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004871690929234653,
+                    "release_timescale": 12.795235994217482,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.7442546712008813,
+            "well_fill_power": 0.6420024139400073,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00086238112190379,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.021332247528658015,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012435122657209101,
+                    "release_timescale": 17.96390518767834,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.041981496807109914,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-1F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.3533667050354152,
+            "well_fill_power": 0.45952628933416073,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004820804079457882,
+                    "release_timescale": 0.618782853899769,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00802738549589788,
+                    "release_timescale": 10.338008834815444,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.568740616964221,
+            "well_fill_power": 0.5072389117369496,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0010506642081100296,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.020490260611482094,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011379224057673457,
+                    "release_timescale": 19.08245281088154,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04109180050397435,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-5G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.25927571482753553,
+            "well_fill_power": 0.13292195206320698,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0008621117032367289,
+                    "release_timescale": 0.5166701395455368,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0010369049910313808,
+                    "release_timescale": 7.067570188212995,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.9907736631316775,
+            "well_fill_power": 0.4254124427091696,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007969351193308574,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015646231422446515,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014880459703360062,
+                    "release_timescale": 16.961394547047643,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02978630406150084,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-2G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.319959284814435,
+            "well_fill_power": 0.4372773437348166,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004018508657397782,
+                    "release_timescale": 0.6715125228340367,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008963579997588537,
+                    "release_timescale": 13.685398921155521,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.29130992309610426,
+            "well_fill_power": 0.9071807776501377,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.007219531248187351,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.20695099077211895,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.10512135012968528,
+                    "release_timescale": 18.87265006893527,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.40985335365154774,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-1G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.451585328605574,
+            "well_fill_power": 0.4462589250850657,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004622296928834188,
+                    "release_timescale": 0.5790952846065933,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008781140282582311,
+                    "release_timescale": 13.020922431003456,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.2165855728090182,
+            "well_fill_power": 0.6279491368984264,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0013508558778236993,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.028701495977294687,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012036152535125674,
+                    "release_timescale": 18.115802391699226,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.055426634708783444,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-5H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.31492663905753465,
+            "well_fill_power": 0.07071312566413757,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00047362174299446833,
+                    "release_timescale": 0.1277138955656709,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0004467276138450232,
+                    "release_timescale": 6.737418540373546,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.042616735239455,
+            "well_fill_power": 0.32691805957387776,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.00019620296473490817,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0030116772188380552,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01348419553385647,
+                    "release_timescale": 19.753972029539547,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005891485961421739,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-2H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.2777877692874147,
+            "well_fill_power": 0.4273133753968126,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004622947673853075,
+                    "release_timescale": 0.6575786799131169,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007215598268211675,
+                    "release_timescale": 11.51432367173161,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.2793857412735083,
+            "well_fill_power": 0.6826727845746353,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0006071229935372816,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01971409779870855,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.024803138549766766,
+                    "release_timescale": 12.274135612139446,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.036213812918867855,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-1H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.332717231781633,
+            "well_fill_power": 0.4238439499042818,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005052762960713329,
+                    "release_timescale": 0.6045943549003643,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007501037340275617,
+                    "release_timescale": 12.930167750641498,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.095355371215426,
+            "well_fill_power": 0.6772120411304677,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0017424108638811524,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.031937312374096145,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014620910185448855,
+                    "release_timescale": 17.024394389928133,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06610726161293098,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-6E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.1074816534533016,
+            "well_fill_power": 0.42686628910114083,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003994564047648916,
+                    "release_timescale": 0.48896846611773,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005450613010391762,
+                    "release_timescale": 6.484432516408381,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.3587700438463064,
+            "well_fill_power": 0.436957327526764,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0006461192739350999,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011484162746048356,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005433695468848976,
+                    "release_timescale": 19.17597099384467,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02417714602399335,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-2E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.407788336781933,
+            "well_fill_power": 0.505530347746476,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003715365270881608,
+                    "release_timescale": 0.598772022023165,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007798150065916679,
+                    "release_timescale": 11.140556931352224,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4391881093669951,
+            "well_fill_power": 0.6099005929829807,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0008228904718234429,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014101940460204037,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015203395611168158,
+                    "release_timescale": 15.16793400715066,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02729625924506909,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-3F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.7609817283978155,
+            "well_fill_power": 0.47476598261611275,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005751832035655705,
+                    "release_timescale": 0.5013192396855725,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0058013120468748194,
+                    "release_timescale": 9.019435622784554,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.4151813179762684,
+            "well_fill_power": 0.36630996891479345,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007576358645936008,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012964082537314462,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004875025630942291,
+                    "release_timescale": 21.357503765305342,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.029469066291349447,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-6F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.5878169494764,
+            "well_fill_power": 0.44818515017359195,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00513997035275003,
+                    "release_timescale": 0.551773867291904,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006366622830084458,
+                    "release_timescale": 8.129109229032885,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.401535750409979,
+            "well_fill_power": 0.4067524480923102,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.001873226073015574,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015654221193409253,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00010094652510289941,
+                    "release_timescale": 18.21714527795894,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.045120726982850703,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-3G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.5378802922672332,
+            "well_fill_power": 0.17845595229331362,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004054831177139522,
+                    "release_timescale": 0.6066165836920675,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00473567859499821,
+                    "release_timescale": 10.761191481447783,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.690864302541983,
+            "well_fill_power": 0.7996609782627976,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.001127927549663924,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03058399325729271,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0335532030004657,
+                    "release_timescale": 17.609876522359063,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0644340782501101,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-6G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.9441255285472052,
+            "well_fill_power": 0.3126778759222923,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.003782358792684477,
+                    "release_timescale": 0.5790245316468606,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0055154468056469305,
+                    "release_timescale": 10.140895951877052,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.299538890585118,
+            "well_fill_power": 0.6760547885069655,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0011059293258744724,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.024317248344916807,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01751663805535402,
+                    "release_timescale": 14.75972710006487,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04729659911349703,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-3H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.7384764607835494,
+            "well_fill_power": 0.24385244875999426,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0044984480785263195,
+                    "release_timescale": 0.610834859446312,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006172604615492771,
+                    "release_timescale": 11.365982941805331,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -4.214859117367194,
+            "well_fill_power": 0.5279963979554153,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0004962133373600542,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010555936066064916,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.028879201851282968,
+                    "release_timescale": 13.082226406625448,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02018212609684707,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "6-6H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.054794183606708,
+            "well_fill_power": 0.35224478593678754,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004421502677394435,
+                    "release_timescale": 0.5615413323716344,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0040523456354966455,
+                    "release_timescale": 8.170727281829832,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.6814683811903897,
+            "well_fill_power": 0.7420237378351364,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009663194060431215,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02922414246520557,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012061150066268138,
+                    "release_timescale": 16.650886534972393,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.05554594290338075,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-4E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.583370229879651,
+            "well_fill_power": 0.46200821169744927,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.007218032553897631,
+                    "release_timescale": 0.5933238570554653,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016270699582020962,
+                    "release_timescale": 15.17978781956171,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.547037726458646,
+            "well_fill_power": 0.4440340765878835,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.012398470019858662,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.013588532057204773,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0033076196820805855,
+                    "release_timescale": 21.745488231493272,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.10192211738834679,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-4F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.303849800418715,
+            "well_fill_power": 0.3675404356853395,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00607717160244701,
+                    "release_timescale": 0.5331632242362717,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.007181675813279526,
+                    "release_timescale": 12.622044375799053,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.9723187991578124,
+            "well_fill_power": 0.37858731487734504,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.014006544494628716,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015320662863539341,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0025212888269769145,
+                    "release_timescale": 24.90430551738998,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.12542306825618563,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-4G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8902210924317099,
+            "well_fill_power": 0.2839300396949063,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005247900855872167,
+                    "release_timescale": 0.5889247094908092,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008385333363757084,
+                    "release_timescale": 13.180614927662099,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.4216528056400204,
+            "well_fill_power": 0.5738021128082543,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 9.107439207552193e-05,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0003237786127472859,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01827923114623513,
+                    "release_timescale": 10.45212359274248,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0007352401829901897,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-4H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8209825099298211,
+            "well_fill_power": 0.27151691152104207,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005044561492386488,
+                    "release_timescale": 0.5340902651265126,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00455340216199226,
+                    "release_timescale": 10.40445019349417,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -4.338710776922862,
+            "well_fill_power": 0.542655073391114,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.005287873606141377,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01941310963295597,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.032194631068854486,
+                    "release_timescale": 19.866250060746125,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.04867696150817372,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-5E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6740142171613588,
+            "well_fill_power": 0.4330640538740276,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005456278184763515,
+                    "release_timescale": 0.5463913543061162,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006622306271986885,
+                    "release_timescale": 10.000546031057679,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.7404789189510512,
+            "well_fill_power": 0.5273958369457334,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0008628941439475763,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.016927776415501264,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014328059191903462,
+                    "release_timescale": 16.588864147771343,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03352258455763929,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-5F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.9530137539191306,
+            "well_fill_power": 0.42022198135423766,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004713142375046133,
+                    "release_timescale": 0.5554589555436271,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004704743577884838,
+                    "release_timescale": 9.025616173150118,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.0414934568123893,
+            "well_fill_power": 0.47073197418468865,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0007648206434197828,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014895576546782856,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.005022977074971898,
+                    "release_timescale": 17.01390645211877,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030291802801537263,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-5G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.8292997520233529,
+            "well_fill_power": 0.32597112713790266,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004522669044984372,
+                    "release_timescale": 0.6425871234589173,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010520519081861399,
+                    "release_timescale": 13.400374968497605,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.2541836471747589,
+            "well_fill_power": 0.8735791905342047,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 2.1482023320904464e-33,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 4.256043638393023e-32,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.27967836367428134,
+                    "release_timescale": 7.1531407664297095,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 8.282032260538468e-32,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-5H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.6472903291648969,
+            "well_fill_power": 0.23097378533557683,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004146610790141688,
+                    "release_timescale": 0.5689497253794764,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004287580306245682,
+                    "release_timescale": 12.478221695103038,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.6148402337378912,
+            "well_fill_power": 0.8914893489860385,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0015492703061207305,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03918101247880017,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015789926405063485,
+                    "release_timescale": 15.680715182348578,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.07428241704809874,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-6E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.4363785077747877,
+            "well_fill_power": 0.13711239272874637,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0022014891037607136,
+                    "release_timescale": 0.7668869928057204,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.004340621189778198,
+                    "release_timescale": 12.828342393218984,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.1206696889384955,
+            "well_fill_power": 0.442564528492129,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0005801346737386498,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011235974437806079,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0040813368045816215,
+                    "release_timescale": 19.552278428083653,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02285500607108751,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-6F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6746177239272801,
+            "well_fill_power": 0.4472931735464609,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004026466005233343,
+                    "release_timescale": 0.7400291264832326,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012137566403970877,
+                    "release_timescale": 18.983473773135536,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.5556539415396116,
+            "well_fill_power": 0.5307485899942079,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0008425016599792498,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015825493654886637,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010773062386887142,
+                    "release_timescale": 18.861656226566037,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0332378869375782,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-6G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.4635419590660614,
+            "well_fill_power": 0.47091007542143715,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.005165832357993061,
+                    "release_timescale": 0.8271484736211243,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.019629732783446565,
+                    "release_timescale": 16.495519416447763,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.6337767559297244,
+            "well_fill_power": 0.2073186596783404,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 1.9122414911371643e-07,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 4.407374764231964e-06,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.002008471369346655,
+                    "release_timescale": 5.000000000000001,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 8.443769161659464e-06,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "4-6H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.197916905338396,
+            "well_fill_power": 0.4183321905565567,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.00363390199728513,
+                    "release_timescale": 0.6471682668179447,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.006065690255461917,
+                    "release_timescale": 10.592350819240654,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6794793565590624,
+            "well_fill_power": 0.7841016340244941,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0009604764020366586,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.027733165204954467,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0178651187120765,
+                    "release_timescale": 15.681788264893562,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.055058482654645975,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-1E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3510194699571973,
+            "well_fill_power": 0.47261301720739657,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004408136257144643,
+                    "release_timescale": 0.6774853689461328,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.01563757060147325,
+                    "release_timescale": 14.507456039448753,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.9642745834901363,
+            "well_fill_power": 0.6129378245436069,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.001664382761428786,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.024676141148527425,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.00772934512153879,
+                    "release_timescale": 20.858510381488536,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0486548348703219,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-1F": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.84673948022175,
+            "well_fill_power": 0.4952259723948137,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004037515133404538,
+                    "release_timescale": 0.6771817991822093,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009655539423904309,
+                    "release_timescale": 12.931512208475615,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.578764116499795,
+            "well_fill_power": 0.5898760968058073,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0006449882740078558,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.011617391997389403,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02006588878849222,
+                    "release_timescale": 17.857092231544577,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.02257325013944771,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-1G": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6811525582712668,
+            "well_fill_power": 0.4941855597076121,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004589564939884966,
+                    "release_timescale": 0.6884531743211585,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.012328910402272505,
+                    "release_timescale": 13.008562017436454,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -0.419135639517297,
+            "well_fill_power": 0.9727447381512948,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.003219205039133299,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.06542417334028863,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.0021757470117752887,
+                    "release_timescale": 13.173838894678937,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.12004777154075237,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-1H": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.3398153503674413,
+            "well_fill_power": 0.4457048244924264,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.0038038352807873354,
+                    "release_timescale": 0.6913995325801288,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.009430840028260962,
+                    "release_timescale": 13.535874526837883,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -1.6741603669841854,
+            "well_fill_power": 0.8008708330038272,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0015828160789890784,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.03150406626342604,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.029041236216147872,
+                    "release_timescale": 14.18353353006264,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.05779185797011306,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-2E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -3.0936551847590925,
+            "well_fill_power": 0.4882815851811564,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004589870900901958,
+                    "release_timescale": 0.6486003448135708,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.014914783750014777,
+                    "release_timescale": 13.967361154411192,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.2970758862682676,
+            "well_fill_power": 0.6138397838192291,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0014690362644275605,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.026067518333853998,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.017554688327098802,
+                    "release_timescale": 15.913641687513204,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.050581741138466293,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    },
+    "5-3E": {
+        "parallel": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.334199200382923,
+            "well_fill_power": 0.49124042698157805,
+            "Instant-capture traps n": 2,
+            "traps": [
+                {
+                    "density": 0.004618169082034648,
+                    "release_timescale": 0.6354572772913428,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.010329431009068968,
+                    "release_timescale": 10.792341544450299,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        },
+        "serial": {
+            "full_well_depth": 200000.0,
+            "well_notch_depth": -2.7965902694820053,
+            "well_fill_power": 0.5087331860572999,
+            "Instant-capture traps n": 4,
+            "traps": [
+                {
+                    "density": 0.0008738785569245151,
+                    "release_timescale": 1.823,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.015765318672043626,
+                    "release_timescale": 4.761,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.008703484148835325,
+                    "release_timescale": 16.20638226868223,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                },
+                {
+                    "density": 0.030974734901579704,
+                    "release_timescale": 53.626,
+                    "fractional_volume_none_exposed": 0.0,
+                    "fractional_volume_full_exposed": 0.0
+                }
+            ]
+        }
+    }
+}
