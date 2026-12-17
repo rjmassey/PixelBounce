@@ -3,8 +3,27 @@
 PixelBounce experiments for measuring the impact of detector pixel-bounce
 effects on weak-lensing shear estimates.
 
-The repository contains three command-line Python programs that combine the
-original analysis notebooks:
+## Repository layout
+
+- [science_flowdown](science_flowdown/) contains the three original weak-lensing
+  experiments described below.
+- [calibration](calibration/) is reserved for the Euclid charge-injection
+  calibration and the serial overscan and corner-plot PDFs.
+- [zane_original](zane_original/) preserves Zane Lentz’s original ArCTIc fitting
+  workflow, tests and CTI calibration table for reference.
+
+## Installation
+
+From the repository root, install the two Python packages in editable mode
+with `python -m pip install -e .`. Use `python -m pip install -e '.[science]'`
+to include the scientific Python dependencies listed below. SHE_MetaCal,
+the historical ArCTIc interface and SExtractor require separate setup.
+The reference files in `zane_original` stay outside the installed packages.
+
+## Science flowdown
+
+The three command-line programs combine the original analysis notebooks.
+Run the examples from the repository root.
 
 - `euclid_galaxy_maker.py` generates paired Euclid-like FITS postage stamps.
 - `shear_test_metacal.py` runs shear-recovery tests and PixelBounce parameter
@@ -44,28 +63,28 @@ export ARCTIC_PATH=/path/to/arctic/python
 See the complete command-line help with:
 
 ```bash
-python euclid_galaxy_maker.py --help
-python shear_test_metacal.py --help
-python flux_test_metacal.py --help
+python science_flowdown/euclid_galaxy_maker.py --help
+python science_flowdown/shear_test_metacal.py --help
+python science_flowdown/flux_test_metacal.py --help
 ```
 
 Generate input stamps before running the analyses:
 
 ```bash
 # Reproduce the 3x point-source notebook setup
-python euclid_galaxy_maker.py --preset 3x
+python science_flowdown/euclid_galaxy_maker.py --preset 3x
 
 # Generate detector-PSF galaxy stamps
-python euclid_galaxy_maker.py --preset detector
+python science_flowdown/euclid_galaxy_maker.py --preset detector
 
 # Generate several flux levels with a fixed seed
-python euclid_galaxy_maker.py \
+python science_flowdown/euclid_galaxy_maker.py \
   --preset detector \
   --flux 1300 5200 13000 \
   --seed 1
 
 # Generate one folder per input shear
-python euclid_galaxy_maker.py \
+python science_flowdown/euclid_galaxy_maker.py \
   --preset detector \
   --flux 1300 \
   --g1 0 0.005 -0.005 0.01 -0.01 0.02 -0.02
@@ -81,21 +100,21 @@ Typical commands:
 
 ```bash
 # Shear recovery with the oversampled PSF
-python shear_test_metacal.py shear --psf-mode 3x
+python science_flowdown/shear_test_metacal.py shear --psf-mode 3x
 
 # Shear recovery with a selected input-folder pattern
-python shear_test_metacal.py shear \
+python science_flowdown/shear_test_metacal.py shear \
   --psf-mode detector \
   --pattern "gal_stamps_1300_0*"
 
 # PixelBounce sensitivity sweep
-python shear_test_metacal.py sweep --n-points 5 --n-files 100
+python science_flowdown/shear_test_metacal.py sweep --n-points 5 --n-files 100
 
 # Flux tests
-python flux_test_metacal.py flux --psf-mode detector
+python science_flowdown/flux_test_metacal.py flux --psf-mode detector
 
 # Alpha/beta scan
-python flux_test_metacal.py scan \
+python science_flowdown/flux_test_metacal.py scan \
   --psf-mode detector \
   --alpha 0 0.5 1 \
   --beta -0.3 0 0.3 \
@@ -106,7 +125,7 @@ The flux scan can recreate plots from an existing CSV without rerunning the
 expensive simulation:
 
 ```bash
-python flux_test_metacal.py scan \
+python science_flowdown/flux_test_metacal.py scan \
   --psf-mode detector \
   --plot-only pb_alpha_beta_dg1_vs_SN_detector.csv
 ```
@@ -143,9 +162,9 @@ The scripts intentionally lazy-load heavy scientific dependencies so that
 changes, at minimum verify:
 
 ```bash
-python euclid_galaxy_maker.py --help
-python shear_test_metacal.py --help
-python flux_test_metacal.py --help
+python science_flowdown/euclid_galaxy_maker.py --help
+python science_flowdown/shear_test_metacal.py --help
+python science_flowdown/flux_test_metacal.py --help
 ```
 
 For changes that affect numerical results, record the input data, dependency
@@ -153,4 +172,5 @@ versions, command line, and output location so the result can be reproduced.
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [MIT License](LICENSE). The archived
+ArCTIc files retain their [original licence](zane_original/license.txt).
