@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PixelBounce"
+version = "0.1.0.dev0"
+description = "Euclid pixel-bounce calibration and weak-lensing science flowdown"
+readme = "README.md"
+
+[project.optional-dependencies]
+science = ["numpy", "astropy", "galsim", "tqdm", "pandas", "matplotlib"]
+
+[tool.setuptools]
+packages = ["science_flowdown", "calibration"]
